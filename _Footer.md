@@ -3,7 +3,7 @@ Klient 2
 Nimi: Linda Nuuskmõmmik
 Sugu: naine
 Elukutse: kalur
-Vanus: 78
+Vanus: 45
 Elukoht: Märjamäe talu
 Perekonnas: Mees, 5 last
 Hobid: Mõttesport
